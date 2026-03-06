@@ -1,0 +1,269 @@
+# ============================================
+# UNITY .GITIGNORE
+# For Unity Audio & Video Labs Project
+# ============================================
+
+# This file prevents unnecessary Unity files from being tracked by Git
+# It keeps your repository clean and reduces file size
+
+# ============================================
+# UNITY GENERATED FILES
+# ============================================
+
+# Unity cache và temp files
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# Backup và auto-generated
+*.stackdump
+*.log
+*.tmp
+*_BackUpThisFolder_ButDontShipItWithYourGame/
+*_BurstDebugInformation_DoNotShip/
+
+# MemoryCaptures có thể cực lớn
+[Mm]emoryCaptures/
+
+# Asset meta data (chỉ nên ignore nếu làm việc một mình)
+# Uncomment dòng dưới nếu bạn làm project một mình
+# *.meta
+
+# ============================================
+# UNITY ASSET STORE PACKAGES
+# ============================================
+
+# Asset Store Tools
+[Aa]ssets/AssetStoreTools*
+
+# TextMesh Pro
+# (Nếu bạn dùng TMP, nên commit files này)
+# [Aa]ssets/TextMesh Pro/
+
+# ============================================
+# VISUAL STUDIO / RIDER
+# ============================================
+
+# Visual Studio cache files
+.vs/
+.vscode/
+
+# Rider
+.idea/
+*.sln.iml
+
+# Visual Studio Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# ============================================
+# JETBRAINS RIDER
+# ============================================
+.idea/
+*.sln.iml
+.idea_modules/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# ============================================
+# WINDOWS
+# ============================================
+
+# Windows image file caches
+Thumbs.db
+Thumbs.db.meta
+ehthumbs.db
+ehthumbs_vista.db
+
+# Folder config file
+[Dd]esktop.ini
+
+# Recycle Bin
+$RECYCLE.BIN/
+
+# Windows shortcuts
+*.lnk
+
+# ============================================
+# MACOS
+# ============================================
+
+.DS_Store
+.DS_Store?
+.AppleDouble
+.LSOverride
+
+# Icon must end with two \r
+Icon
+
+# Thumbnails
+._*
+
+# Files that might appear in the root of a volume
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Directories potentially created on remote AFP share
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# ============================================
+# LINUX
+# ============================================
+
+*~
+
+# temporary files which can be created if a process still has a handle open of a deleted file
+.fuse_hidden*
+
+# KDE directory preferences
+.directory
+
+# Linux trash folder which might appear on any partition or disk
+.Trash-*
+
+# .nfs files are created when an open file is removed but is still being accessed
+.nfs*
+
+# ============================================
+# MONODEVELOP / XAMARIN STUDIO
+# ============================================
+
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# ============================================
+# GRADLE (for Android builds)
+# ============================================
+
+.gradle/
+gradle-app.setting
+!gradle-wrapper.jar
+.gradletasknamecache
+
+# ============================================
+# AUTODESK FBXCONVERTER
+# ============================================
+
+# Autodesk FBX Converter
+FBXMaxExport.txt
+FBXMaxExportBinaryVersion.txt
+
+# ============================================
+# CUSTOM - AUDIO & VIDEO PROJECT SPECIFIC
+# ============================================
+
+# Large video files (optional - nếu video quá lớn)
+# Assets/Videos/*.mp4
+# Assets/Videos/*.mov
+# Assets/Videos/*.avi
+
+# Large audio files (optional - nếu audio quá lớn)
+# Assets/Audio/BGM/*.mp3
+# Assets/Audio/BGM/*.wav
+# Assets/Audio/BGM/*.ogg
+
+# Recordings (nếu có record gameplay)
+Recordings/
+*.mp4
+*.mov
+*.avi
+
+# Screenshots
+Screenshots/
+*.png
+*.jpg
+
+# ============================================
+# CRASH LOGS
+# ============================================
+
+# Crashlytics generated file
+crashlytics-build.properties
+
+# Crash logs
+sysinfo.txt
+*.stackdump
+
+# ============================================
+# PLASTIC SCM
+# ============================================
+
+.plastic/
+
+# ============================================
+# JETBRAINS RIDER CACHE
+# ============================================
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+# ============================================
+# ADDITIONAL IGNORES
+# ============================================
+
+# Fmod
+[Aa]ssets/Plugins/FMOD/Cache/
+[Aa]ssets/Plugins/FMOD/Cache.meta
+fmod_editor.log
+
+# OculusVR
+[Aa]ssets/Oculus/
+[Aa]ssets/Oculus.meta
+
+# ============================================
+# PROJECT BUILD OUTPUT
+# ============================================
+
+# Build results
+[Bb]uild/
+[Bb]uilds/
+
+# NuGet Packages
+*.nupkg
+**/packages/*
+
+# ============================================
+# NOTES / DOCS (Optional - Uncomment nếu không muốn track)
+# ============================================
+
+# Nếu không muốn track notes cá nhân
+# Notes/
+# TODO.txt
+# *.md (KHÔNG nên ignore nếu có README.md quan trọng)
+
+# ============================================
+# END OF .GITIGNORE
+# ============================================
